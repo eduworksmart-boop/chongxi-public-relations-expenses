@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!AGENTS.md
+!ANTIGRAVITY.md
+.env
+.env.*
+*.key
+*.pem
