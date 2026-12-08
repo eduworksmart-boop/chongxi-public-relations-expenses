@@ -2,4 +2,8 @@
 
 整理公共關係費單據及請購單的作業專案。原始單據、試算表及產出可能包含個人或交易資訊，預設不公開。
 
-現有作業規則見本機 `.agents/skills/chongxi-public-relations-expenses/SKILL.md`。網站內容與用途尚待確認。
+本次核對 10 張憑證，共 20 筆明細、7,862 元。兩冊請購單的備註依欄寬自動縮小，作用中請購工作表各印一張 A4。請購日期與交貨日期仍待填。
+
+- [v4 第 1 冊（3,841 元）](output/20261208_公共關係費請購單_v4_第1冊.xlsx)
+- [v4 第 2 冊（4,021 元）](output/20261208_公共關係費請購單_v4_第2冊.xlsx)
+- [公共關係費製單技能](.agents/skills/chongxi-public-relations-expenses/SKILL.md)
